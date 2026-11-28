@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T09:47:45.860Z",
+  "generated_at": "2026-11-28T17:56:30.392Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -13,9 +13,9 @@
     "url": "tangerangcrazyrunners"
   },
   "week_start": "2026-11-23",
-  "week_end": "2026-11-28",
+  "week_end": "2026-11-29",
   "metric": "distance",
-  "total_activities": 20,
+  "total_activities": 18,
   "total_athletes": 10,
   "leaderboard": [
     {
@@ -31,6 +31,17 @@
     },
     {
       "rank": 2,
+      "name": "David Nolan",
+      "distance_km": 22.53,
+      "moving_time_sec": 5939,
+      "moving_time": "1j 38m",
+      "pace": "4:24",
+      "activities": 2,
+      "elev_m": 0,
+      "photo": "assets/athletes/7442783.jpg"
+    },
+    {
+      "rank": 3,
       "name": "Yudo Adrian",
       "distance_km": 21.11,
       "moving_time_sec": 6420,
@@ -39,17 +50,6 @@
       "activities": 1,
       "elev_m": 0,
       "photo": "assets/athletes/16988697.jpg"
-    },
-    {
-      "rank": 3,
-      "name": "Toni Djiaw",
-      "distance_km": 21.1,
-      "moving_time_sec": 7380,
-      "moving_time": "2j 3m",
-      "pace": "5:50",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/142218523.jpg"
     },
     {
       "rank": 4,
@@ -75,14 +75,14 @@
     },
     {
       "rank": 6,
-      "name": "Brent F",
-      "distance_km": 15.03,
-      "moving_time_sec": 5220,
-      "moving_time": "1j 27m",
-      "pace": "5:47",
-      "activities": 1,
+      "name": "severinus tyan",
+      "distance_km": 12.8,
+      "moving_time_sec": 5509,
+      "moving_time": "1j 31m",
+      "pace": "7:10",
+      "activities": 2,
       "elev_m": 0,
-      "photo": "assets/athletes/1047634846.jpg"
+      "photo": "assets/athletes/27221918.jpg"
     },
     {
       "rank": 7,
@@ -108,24 +108,25 @@
     },
     {
       "rank": 9,
-      "name": "Steven Cloon",
-      "distance_km": 10,
-      "moving_time_sec": 4260,
-      "moving_time": "1j 11m",
-      "pace": "7:06",
+      "name": "Halisa Maulidia",
+      "distance_km": 7.19,
+      "moving_time_sec": 3223,
+      "moving_time": "53m 43s",
+      "pace": "7:28",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/83609058.jpg"
+      "photo": "assets/athletes/153432832.jpg"
     },
     {
       "rank": 10,
-      "name": "Ike Kusumawati",
-      "distance_km": 9.09,
-      "moving_time_sec": 4080,
-      "moving_time": "1j 8m",
-      "pace": "7:29",
+      "name": "Mohammad Nazir",
+      "distance_km": 5.06,
+      "moving_time_sec": 2072,
+      "moving_time": "34m 32s",
+      "pace": "6:49",
       "activities": 1,
-      "elev_m": 0
+      "elev_m": 0,
+      "photo": "assets/athletes/18323542.jpg"
     }
   ]
 }
