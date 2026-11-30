@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T22:28:08.953Z",
+  "generated_at": "2026-11-30T06:14:53.615Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -15,7 +15,41 @@
   "week_start": "2026-11-30",
   "week_end": "2026-11-30",
   "metric": "distance",
-  "total_activities": 0,
-  "total_athletes": 0,
-  "leaderboard": []
+  "total_activities": 3,
+  "total_athletes": 3,
+  "leaderboard": [
+    {
+      "rank": 1,
+      "name": "severinus tyan",
+      "distance_km": 18.65,
+      "moving_time_sec": 8040,
+      "moving_time": "2j 14m",
+      "pace": "7:11",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/27221918.jpg"
+    },
+    {
+      "rank": 2,
+      "name": "Harmada Hutajulu",
+      "distance_km": 7.32,
+      "moving_time_sec": 4740,
+      "moving_time": "1j 19m",
+      "pace": "10:48",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/20040717.jpg"
+    },
+    {
+      "rank": 3,
+      "name": "Hendri Mulyadi",
+      "distance_km": 0.79,
+      "moving_time_sec": 1394,
+      "moving_time": "23m 14s",
+      "pace": "29:25",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/137028433.jpg"
+    }
+  ]
 }
