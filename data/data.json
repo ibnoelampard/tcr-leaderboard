@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T06:14:53.615Z",
+  "generated_at": "2026-11-30T20:49:31.973Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -7,30 +7,63 @@
     "city": "Tangerang",
     "state": "Banten",
     "country": "Indonesia",
-    "member_count": 155,
+    "member_count": 156,
     "profile": "assets/logo.jpg",
     "cover_photo": "assets/cover.jpg",
     "url": "tangerangcrazyrunners"
   },
   "week_start": "2026-11-30",
-  "week_end": "2026-11-30",
+  "week_end": "2026-12-01",
   "metric": "distance",
-  "total_activities": 3,
-  "total_athletes": 3,
+  "total_activities": 14,
+  "total_athletes": 10,
   "leaderboard": [
     {
       "rank": 1,
       "name": "severinus tyan",
-      "distance_km": 18.65,
-      "moving_time_sec": 8040,
-      "moving_time": "2j 14m",
-      "pace": "7:11",
-      "activities": 1,
+      "distance_km": 43.01,
+      "moving_time_sec": 17940,
+      "moving_time": "4j 59m",
+      "pace": "6:57",
+      "activities": 2,
       "elev_m": 0,
       "photo": "assets/athletes/27221918.jpg"
     },
     {
       "rank": 2,
+      "name": "Coco Tsl",
+      "distance_km": 15.21,
+      "moving_time_sec": 6840,
+      "moving_time": "1j 54m",
+      "pace": "7:30",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/148842377.jpg"
+    },
+    {
+      "rank": 3,
+      "name": "Alex Rusman",
+      "distance_km": 15.01,
+      "moving_time_sec": 6240,
+      "moving_time": "1j 44m",
+      "pace": "6:56",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/153243434.jpg"
+    },
+    {
+      "rank": 4,
+      "name": "Made Wardhana",
+      "distance_km": 8.08,
+      "moving_time_sec": 3066,
+      "moving_time": "51m 6s",
+      "pace": "6:19",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/36149048.jpg"
+    },
+    {
+      "rank": 5,
       "name": "Harmada Hutajulu",
       "distance_km": 7.32,
       "moving_time_sec": 4740,
@@ -41,15 +74,59 @@
       "photo": "assets/athletes/20040717.jpg"
     },
     {
-      "rank": 3,
-      "name": "Hendri Mulyadi",
-      "distance_km": 0.79,
-      "moving_time_sec": 1394,
-      "moving_time": "23m 14s",
-      "pace": "29:25",
+      "rank": 6,
+      "name": "Aditya Rudy",
+      "distance_km": 6.52,
+      "moving_time_sec": 3172,
+      "moving_time": "52m 52s",
+      "pace": "8:07",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/137028433.jpg"
+      "photo": "assets/athletes/27344421.jpg"
+    },
+    {
+      "rank": 7,
+      "name": "Denny Hy",
+      "distance_km": 5.51,
+      "moving_time_sec": 2146,
+      "moving_time": "35m 46s",
+      "pace": "6:29",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/62565051.jpg"
+    },
+    {
+      "rank": 8,
+      "name": "Fritz Wildan",
+      "distance_km": 5.23,
+      "moving_time_sec": 2512,
+      "moving_time": "41m 52s",
+      "pace": "8:00",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/26923775.jpg"
+    },
+    {
+      "rank": 9,
+      "name": "Hanif Rahmadian",
+      "distance_km": 5.05,
+      "moving_time_sec": 2784,
+      "moving_time": "46m 24s",
+      "pace": "9:11",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/17887937.jpg"
+    },
+    {
+      "rank": 10,
+      "name": "Boris Lethe",
+      "distance_km": 3.59,
+      "moving_time_sec": 1696,
+      "moving_time": "28m 16s",
+      "pace": "7:52",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/37690983.jpg"
     }
   ]
 }
