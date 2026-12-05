@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:43:30.514Z",
+  "generated_at": "2026-12-05T02:15:08.055Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -15,54 +15,77 @@
   "week_start": "2026-11-30",
   "week_end": "2026-12-05",
   "metric": "distance",
-  "total_activities": 19,
+  "total_activities": 16,
   "total_athletes": 10,
   "leaderboard": [
     {
       "rank": 1,
-      "name": "severinus tyan",
-      "distance_km": 22.22,
-      "moving_time_sec": 9300,
-      "moving_time": "2j 35m",
-      "pace": "6:59",
+      "name": "Aditya Rudy",
+      "distance_km": 21.1,
+      "moving_time_sec": 8220,
+      "moving_time": "2j 17m",
+      "pace": "6:30",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/27221918.jpg"
+      "photo": "assets/athletes/27344421.jpg"
     },
     {
       "rank": 2,
-      "name": "Alex Rusman",
-      "distance_km": 14.02,
-      "moving_time_sec": 6617,
-      "moving_time": "1j 50m",
-      "pace": "7:52",
-      "activities": 2,
+      "name": "Toni Djiaw",
+      "distance_km": 21.03,
+      "moving_time_sec": 8220,
+      "moving_time": "2j 17m",
+      "pace": "6:31",
+      "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/153243434.jpg"
+      "photo": "assets/athletes/142218523.jpg"
     },
     {
       "rank": 3,
-      "name": "Friskha Chaca",
-      "distance_km": 10.5,
-      "moving_time_sec": 4200,
-      "moving_time": "1j 10m",
-      "pace": "6:40",
-      "activities": 1,
+      "name": "Yudo Adrian",
+      "distance_km": 19.22,
+      "moving_time_sec": 5844,
+      "moving_time": "1j 37m",
+      "pace": "5:04",
+      "activities": 2,
       "elev_m": 0,
-      "photo": "assets/athletes/31777986.jpg"
+      "photo": "assets/athletes/16988697.jpg"
     },
     {
       "rank": 4,
-      "name": "Ery Murniasih",
-      "distance_km": 10.29,
-      "moving_time_sec": 5008,
-      "moving_time": "1j 23m",
-      "pace": "8:07",
-      "activities": 2,
-      "elev_m": 0
+      "name": "Brent F",
+      "distance_km": 15.02,
+      "moving_time_sec": 5280,
+      "moving_time": "1j 28m",
+      "pace": "5:52",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/1047634846.jpg"
     },
     {
       "rank": 5,
+      "name": "Erick Yanto",
+      "distance_km": 12.59,
+      "moving_time_sec": 5414,
+      "moving_time": "1j 30m",
+      "pace": "7:10",
+      "activities": 2,
+      "elev_m": 0,
+      "photo": "assets/athletes/164750862.jpg"
+    },
+    {
+      "rank": 6,
+      "name": "Ardy Fardiansyah",
+      "distance_km": 11.02,
+      "moving_time_sec": 3840,
+      "moving_time": "1j 4m",
+      "pace": "5:48",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/32392407.jpg"
+    },
+    {
+      "rank": 7,
       "name": "Santi Kurniasari",
       "distance_km": 10.11,
       "moving_time_sec": 4680,
@@ -73,59 +96,36 @@
       "photo": "assets/athletes/50128426.jpg"
     },
     {
-      "rank": 6,
-      "name": "Bram Siagian",
-      "distance_km": 10.02,
-      "moving_time_sec": 4800,
-      "moving_time": "1j 20m",
-      "pace": "7:59",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/186650879.jpg"
-    },
-    {
-      "rank": 7,
-      "name": "Brent F",
-      "distance_km": 10.02,
-      "moving_time_sec": 3720,
-      "moving_time": "1j 2m",
-      "pace": "6:11",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/1047634846.jpg"
-    },
-    {
       "rank": 8,
-      "name": "Oline CJ",
-      "distance_km": 8,
-      "moving_time_sec": 4140,
-      "moving_time": "1j 9m",
-      "pace": "8:38",
+      "name": "Nani Liauw",
+      "distance_km": 10.03,
+      "moving_time_sec": 4500,
+      "moving_time": "1j 15m",
+      "pace": "7:29",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/105349381.jpg"
+      "photo": "assets/athletes/110525527.jpg"
     },
     {
       "rank": 9,
-      "name": "Ibnoelampard Noe",
-      "distance_km": 7.51,
-      "moving_time_sec": 3485,
-      "moving_time": "58m 5s",
-      "pace": "7:44",
+      "name": "Ferry Febyanto",
+      "distance_km": 9.83,
+      "moving_time_sec": 5220,
+      "moving_time": "1j 27m",
+      "pace": "8:51",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/130551674.jpg"
+      "photo": "assets/athletes/4719443.jpg"
     },
     {
       "rank": 10,
-      "name": "Made Wardhana",
-      "distance_km": 6.06,
-      "moving_time_sec": 2498,
-      "moving_time": "41m 38s",
-      "pace": "6:52",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/36149048.jpg"
+      "name": "Rani Handayani",
+      "distance_km": 8.46,
+      "moving_time_sec": 4649,
+      "moving_time": "1j 17m",
+      "pace": "9:10",
+      "activities": 2,
+      "elev_m": 0
     }
   ]
 }
