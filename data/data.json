@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T12:52:55.266Z",
+  "generated_at": "2026-12-06T21:37:27.701Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -12,121 +12,22 @@
     "cover_photo": "assets/cover.jpg",
     "url": "tangerangcrazyrunners"
   },
-  "week_start": "2026-11-30",
-  "week_end": "2026-12-06",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-07",
   "metric": "distance",
-  "total_activities": 19,
-  "total_athletes": 10,
+  "total_activities": 1,
+  "total_athletes": 1,
   "leaderboard": [
     {
       "rank": 1,
-      "name": "severinus tyan",
-      "distance_km": 80.4,
-      "moving_time_sec": 35700,
-      "moving_time": "9j 55m",
-      "pace": "7:24",
+      "name": "Hanif Rahmadian",
+      "distance_km": 5.1,
+      "moving_time_sec": 2716,
+      "moving_time": "45m 16s",
+      "pace": "8:53",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/27221918.jpg"
-    },
-    {
-      "rank": 2,
-      "name": "Alex Rusman",
-      "distance_km": 23.01,
-      "moving_time_sec": 9060,
-      "moving_time": "2j 31m",
-      "pace": "6:34",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/153243434.jpg"
-    },
-    {
-      "rank": 3,
-      "name": "Christine .S",
-      "distance_km": 16,
-      "moving_time_sec": 6540,
-      "moving_time": "1j 49m",
-      "pace": "6:49",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/71718168.jpg"
-    },
-    {
-      "rank": 4,
-      "name": "Andreas Mario",
-      "distance_km": 15.11,
-      "moving_time_sec": 8280,
-      "moving_time": "2j 18m",
-      "pace": "9:08",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/64642890.jpg"
-    },
-    {
-      "rank": 5,
-      "name": "Ardy Fardiansyah",
-      "distance_km": 15.03,
-      "moving_time_sec": 5220,
-      "moving_time": "1j 27m",
-      "pace": "5:47",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/32392407.jpg"
-    },
-    {
-      "rank": 6,
-      "name": "Jessica Pangestu",
-      "distance_km": 15.01,
-      "moving_time_sec": 6120,
-      "moving_time": "1j 42m",
-      "pace": "6:48",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/48472455.jpg"
-    },
-    {
-      "rank": 7,
-      "name": "Diana Melina",
-      "distance_km": 15,
-      "moving_time_sec": 5880,
-      "moving_time": "1j 38m",
-      "pace": "6:32",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/126056724.jpg"
-    },
-    {
-      "rank": 8,
-      "name": "Yudo Adrian",
-      "distance_km": 13.02,
-      "moving_time_sec": 4500,
-      "moving_time": "1j 15m",
-      "pace": "5:46",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/16988697.jpg"
-    },
-    {
-      "rank": 9,
-      "name": "Made Wardhana",
-      "distance_km": 11.1,
-      "moving_time_sec": 4500,
-      "moving_time": "1j 15m",
-      "pace": "6:45",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/36149048.jpg"
-    },
-    {
-      "rank": 10,
-      "name": "Jun Pang",
-      "distance_km": 11.02,
-      "moving_time_sec": 4680,
-      "moving_time": "1j 18m",
-      "pace": "7:05",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/19762198.jpg"
+      "photo": "assets/athletes/17887937.jpg"
     }
   ]
 }
