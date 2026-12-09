@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T17:40:40.773Z",
+  "generated_at": "2026-12-09T03:13:56.912Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -21,27 +21,16 @@
     {
       "rank": 1,
       "name": "Alex Rusman",
-      "distance_km": 47.02,
-      "moving_time_sec": 16620,
-      "moving_time": "4j 37m",
-      "pace": "5:53",
-      "activities": 1,
+      "distance_km": 57.03,
+      "moving_time_sec": 20880,
+      "moving_time": "5j 48m",
+      "pace": "6:06",
+      "activities": 2,
       "elev_m": 0,
       "photo": "assets/athletes/153243434.jpg"
     },
     {
       "rank": 2,
-      "name": "Erick Yanto",
-      "distance_km": 14.65,
-      "moving_time_sec": 6197,
-      "moving_time": "1j 43m",
-      "pace": "7:03",
-      "activities": 2,
-      "elev_m": 0,
-      "photo": "assets/athletes/164750862.jpg"
-    },
-    {
-      "rank": 3,
       "name": "Christine .S",
       "distance_km": 13.01,
       "moving_time_sec": 5580,
@@ -52,18 +41,7 @@
       "photo": "assets/athletes/71718168.jpg"
     },
     {
-      "rank": 4,
-      "name": "Ibnoelampard Noe",
-      "distance_km": 10.9,
-      "moving_time_sec": 5609,
-      "moving_time": "1j 33m",
-      "pace": "8:35",
-      "activities": 2,
-      "elev_m": 0,
-      "photo": "assets/athletes/130551674.jpg"
-    },
-    {
-      "rank": 5,
+      "rank": 3,
       "name": "Jun Pang",
       "distance_km": 10.03,
       "moving_time_sec": 4200,
@@ -74,51 +52,40 @@
       "photo": "assets/athletes/19762198.jpg"
     },
     {
-      "rank": 6,
-      "name": "Farhan Kastaa",
-      "distance_km": 10.02,
-      "moving_time_sec": 3351,
-      "moving_time": "55m 51s",
-      "pace": "5:34",
+      "rank": 4,
+      "name": "Oline CJ",
+      "distance_km": 9.26,
+      "moving_time_sec": 4560,
+      "moving_time": "1j 16m",
+      "pace": "8:12",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/1390057573.jpg"
+      "photo": "assets/athletes/105349381.jpg"
+    },
+    {
+      "rank": 5,
+      "name": "dike wicaksono",
+      "distance_km": 9.01,
+      "moving_time_sec": 3344,
+      "moving_time": "55m 44s",
+      "pace": "6:11",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/17481263.jpg"
+    },
+    {
+      "rank": 6,
+      "name": "Erick Yanto",
+      "distance_km": 8.81,
+      "moving_time_sec": 3450,
+      "moving_time": "57m 30s",
+      "pace": "6:32",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/164750862.jpg"
     },
     {
       "rank": 7,
-      "name": "Retno P",
-      "distance_km": 9.16,
-      "moving_time_sec": 4980,
-      "moving_time": "1j 23m",
-      "pace": "9:04",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/190280699.jpg"
-    },
-    {
-      "rank": 8,
-      "name": "Brent F",
-      "distance_km": 8.22,
-      "moving_time_sec": 3334,
-      "moving_time": "55m 34s",
-      "pace": "6:46",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/1047634846.jpg"
-    },
-    {
-      "rank": 9,
-      "name": "Gerardo Yericko",
-      "distance_km": 8.16,
-      "moving_time_sec": 3720,
-      "moving_time": "1j 2m",
-      "pace": "7:36",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/47763557.jpg"
-    },
-    {
-      "rank": 10,
       "name": "severinus tyan",
       "distance_km": 8.09,
       "moving_time_sec": 4020,
@@ -127,6 +94,38 @@
       "activities": 1,
       "elev_m": 0,
       "photo": "assets/athletes/27221918.jpg"
+    },
+    {
+      "rank": 8,
+      "name": "silas soetrisno",
+      "distance_km": 7.45,
+      "moving_time_sec": 2899,
+      "moving_time": "48m 19s",
+      "pace": "6:29",
+      "activities": 1,
+      "elev_m": 0
+    },
+    {
+      "rank": 9,
+      "name": "Yotta Risanggono",
+      "distance_km": 7.04,
+      "moving_time_sec": 3660,
+      "moving_time": "1j 1m",
+      "pace": "8:40",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/125540711.jpg"
+    },
+    {
+      "rank": 10,
+      "name": "Ardy Fardiansyah",
+      "distance_km": 7.02,
+      "moving_time_sec": 2639,
+      "moving_time": "43m 59s",
+      "pace": "6:16",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/32392407.jpg"
     }
   ]
 }
