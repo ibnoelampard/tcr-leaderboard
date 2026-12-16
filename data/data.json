@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:10:44.685Z",
+  "generated_at": "2026-12-16T22:01:48.794Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -13,7 +13,7 @@
     "url": "tangerangcrazyrunners"
   },
   "week_start": "2026-12-14",
-  "week_end": "2026-12-16",
+  "week_end": "2026-12-17",
   "metric": "distance",
   "total_activities": 19,
   "total_athletes": 10,
@@ -31,17 +31,6 @@
     },
     {
       "rank": 2,
-      "name": "Santi Kurniasari",
-      "distance_km": 15.83,
-      "moving_time_sec": 7792,
-      "moving_time": "2j 9m",
-      "pace": "8:12",
-      "activities": 2,
-      "elev_m": 0,
-      "photo": "assets/athletes/50128426.jpg"
-    },
-    {
-      "rank": 3,
       "name": "dike wicaksono",
       "distance_km": 12.54,
       "moving_time_sec": 4500,
@@ -52,7 +41,7 @@
       "photo": "assets/athletes/17481263.jpg"
     },
     {
-      "rank": 4,
+      "rank": 3,
       "name": "Aditya Rudy",
       "distance_km": 11.05,
       "moving_time_sec": 4200,
@@ -63,18 +52,7 @@
       "photo": "assets/athletes/27344421.jpg"
     },
     {
-      "rank": 5,
-      "name": "Ibnoelampard Noe",
-      "distance_km": 10.24,
-      "moving_time_sec": 4560,
-      "moving_time": "1j 16m",
-      "pace": "7:25",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/130551674.jpg"
-    },
-    {
-      "rank": 6,
+      "rank": 4,
       "name": "Made Wardhana",
       "distance_km": 10.1,
       "moving_time_sec": 4440,
@@ -85,7 +63,18 @@
       "photo": "assets/athletes/36149048.jpg"
     },
     {
-      "rank": 7,
+      "rank": 5,
+      "name": "Jun Pang",
+      "distance_km": 10.02,
+      "moving_time_sec": 3840,
+      "moving_time": "1j 4m",
+      "pace": "6:23",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/19762198.jpg"
+    },
+    {
+      "rank": 6,
       "name": "william po",
       "distance_km": 10,
       "moving_time_sec": 4380,
@@ -96,7 +85,7 @@
       "photo": "assets/athletes/181211766.jpg"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Muzammil Akhmad",
       "distance_km": 10,
       "moving_time_sec": 3840,
@@ -107,7 +96,7 @@
       "photo": "assets/athletes/18602303.jpg"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Oline CJ",
       "distance_km": 9.32,
       "moving_time_sec": 3780,
@@ -118,7 +107,7 @@
       "photo": "assets/athletes/105349381.jpg"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Ardy Fardiansyah",
       "distance_km": 9.09,
       "moving_time_sec": 3315,
@@ -127,6 +116,17 @@
       "activities": 1,
       "elev_m": 0,
       "photo": "assets/athletes/32392407.jpg"
+    },
+    {
+      "rank": 10,
+      "name": "Renaldi Wijaya",
+      "distance_km": 8,
+      "moving_time_sec": 2810,
+      "moving_time": "46m 50s",
+      "pace": "5:51",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/143447083.jpg"
     }
   ]
 }
