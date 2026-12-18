@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T23:20:43.832Z",
+  "generated_at": "2026-12-18T03:58:03.218Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -20,17 +20,6 @@
   "leaderboard": [
     {
       "rank": 1,
-      "name": "Farhan Kastaa",
-      "distance_km": 18,
-      "moving_time_sec": 8460,
-      "moving_time": "2j 21m",
-      "pace": "7:50",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/1390057573.jpg"
-    },
-    {
-      "rank": 2,
       "name": "Shelomitha 12",
       "distance_km": 15,
       "moving_time_sec": 6780,
@@ -39,6 +28,17 @@
       "activities": 1,
       "elev_m": 0,
       "photo": "assets/athletes/154370520.jpg"
+    },
+    {
+      "rank": 2,
+      "name": "Brent F",
+      "distance_km": 12.22,
+      "moving_time_sec": 4860,
+      "moving_time": "1j 21m",
+      "pace": "6:38",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/1047634846.jpg"
     },
     {
       "rank": 3,
@@ -64,6 +64,17 @@
     },
     {
       "rank": 5,
+      "name": "dike wicaksono",
+      "distance_km": 10.1,
+      "moving_time_sec": 3600,
+      "moving_time": "1j 0m",
+      "pace": "5:56",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/17481263.jpg"
+    },
+    {
+      "rank": 6,
       "name": "Aldino Wijaksono",
       "distance_km": 10.07,
       "moving_time_sec": 3388,
@@ -74,7 +85,18 @@
       "photo": "assets/athletes/128769022.jpg"
     },
     {
-      "rank": 6,
+      "rank": 7,
+      "name": "Fritz Wildan",
+      "distance_km": 10.03,
+      "moving_time_sec": 4380,
+      "moving_time": "1j 13m",
+      "pace": "7:17",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/26923775.jpg"
+    },
+    {
+      "rank": 8,
       "name": "Jun Pang",
       "distance_km": 10.03,
       "moving_time_sec": 3840,
@@ -85,18 +107,18 @@
       "photo": "assets/athletes/19762198.jpg"
     },
     {
-      "rank": 7,
-      "name": "Yudo Adrian",
-      "distance_km": 10.02,
-      "moving_time_sec": 3119,
-      "moving_time": "51m 59s",
-      "pace": "5:11",
+      "rank": 9,
+      "name": "Muzammil Akhmad",
+      "distance_km": 10,
+      "moving_time_sec": 3600,
+      "moving_time": "1j 0m",
+      "pace": "6:00",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/16988697.jpg"
+      "photo": "assets/athletes/18602303.jpg"
     },
     {
-      "rank": 8,
+      "rank": 10,
       "name": "Renaldi Wijaya",
       "distance_km": 10,
       "moving_time_sec": 3563,
@@ -105,28 +127,6 @@
       "activities": 1,
       "elev_m": 0,
       "photo": "assets/athletes/143447083.jpg"
-    },
-    {
-      "rank": 9,
-      "name": "Aditya Rudy",
-      "distance_km": 9.64,
-      "moving_time_sec": 4440,
-      "moving_time": "1j 14m",
-      "pace": "7:41",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/27344421.jpg"
-    },
-    {
-      "rank": 10,
-      "name": "Erwin Hauw",
-      "distance_km": 8.01,
-      "moving_time_sec": 2463,
-      "moving_time": "41m 3s",
-      "pace": "5:07",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/66730311.jpg"
     }
   ]
 }
