@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T01:00:25.553Z",
+  "generated_at": "2026-12-19T07:28:14.411Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -15,11 +15,22 @@
   "week_start": "2026-12-14",
   "week_end": "2026-12-19",
   "metric": "distance",
-  "total_activities": 20,
+  "total_activities": 14,
   "total_athletes": 10,
   "leaderboard": [
     {
       "rank": 1,
+      "name": "Yudo Adrian",
+      "distance_km": 18.1,
+      "moving_time_sec": 5405,
+      "moving_time": "1j 30m",
+      "pace": "4:59",
+      "activities": 2,
+      "elev_m": 0,
+      "photo": "assets/athletes/16988697.jpg"
+    },
+    {
+      "rank": 2,
       "name": "Toni Djiaw",
       "distance_km": 17.19,
       "moving_time_sec": 6000,
@@ -30,7 +41,7 @@
       "photo": "assets/athletes/142218523.jpg"
     },
     {
-      "rank": 2,
+      "rank": 3,
       "name": "Erwin Hauw",
       "distance_km": 16.3,
       "moving_time_sec": 6660,
@@ -41,7 +52,7 @@
       "photo": "assets/athletes/66730311.jpg"
     },
     {
-      "rank": 3,
+      "rank": 4,
       "name": "Brent F",
       "distance_km": 15.16,
       "moving_time_sec": 5160,
@@ -52,59 +63,47 @@
       "photo": "assets/athletes/1047634846.jpg"
     },
     {
-      "rank": 4,
-      "name": "Jun Pang",
-      "distance_km": 13.29,
-      "moving_time_sec": 5400,
-      "moving_time": "1j 30m",
-      "pace": "6:46",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/19762198.jpg"
-    },
-    {
       "rank": 5,
-      "name": "Lyutasya .",
-      "distance_km": 11.23,
-      "moving_time_sec": 5100,
-      "moving_time": "1j 25m",
-      "pace": "7:34",
+      "name": "Rudy Yulianus",
+      "distance_km": 12.01,
+      "moving_time_sec": 5460,
+      "moving_time": "1j 31m",
+      "pace": "7:35",
       "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/128643628.jpg"
+      "elev_m": 0
     },
     {
       "rank": 6,
-      "name": "Alex Rusman",
-      "distance_km": 10.24,
-      "moving_time_sec": 4560,
-      "moving_time": "1j 16m",
-      "pace": "7:25",
+      "name": "Ardy Fardiansyah",
+      "distance_km": 11.54,
+      "moving_time_sec": 4140,
+      "moving_time": "1j 9m",
+      "pace": "5:59",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/153243434.jpg"
+      "photo": "assets/athletes/32392407.jpg"
     },
     {
       "rank": 7,
-      "name": "severinus tyan",
-      "distance_km": 10.1,
-      "moving_time_sec": 4920,
-      "moving_time": "1j 22m",
-      "pace": "8:07",
+      "name": "Michael Eric TCR",
+      "distance_km": 10.05,
+      "moving_time_sec": 4260,
+      "moving_time": "1j 11m",
+      "pace": "7:04",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/27221918.jpg"
+      "photo": "assets/athletes/30999811.jpg"
     },
     {
       "rank": 8,
-      "name": "Andreas Mario",
-      "distance_km": 10.04,
-      "moving_time_sec": 4560,
-      "moving_time": "1j 16m",
-      "pace": "7:34",
+      "name": "Fritz Wildan",
+      "distance_km": 10,
+      "moving_time_sec": 4320,
+      "moving_time": "1j 12m",
+      "pace": "7:12",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/64642890.jpg"
+      "photo": "assets/athletes/26923775.jpg"
     },
     {
       "rank": 9,

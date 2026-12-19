@@ -1,5 +1,45 @@
 {
   "activities": {
+    "21394571278": {
+      "id": "21394571278",
+      "athlete": "Rudy Yulianus",
+      "athleteId": "184529717",
+      "startDate": "2026-12-19T03:27:52Z",
+      "type": "Run",
+      "distance_km": 12.01,
+      "moving_time_sec": 5460,
+      "distance_m": 12010
+    },
+    "21393760235": {
+      "id": "21393760235",
+      "athlete": "Fritz Wildan",
+      "athleteId": "26923775",
+      "startDate": "2026-12-19T00:18:13Z",
+      "type": "Run",
+      "distance_km": 10,
+      "moving_time_sec": 4320,
+      "distance_m": 10000
+    },
+    "21393712467": {
+      "id": "21393712467",
+      "athlete": "Michael Eric TCR",
+      "athleteId": "30999811",
+      "startDate": "2026-12-18T23:59:24Z",
+      "type": "Run",
+      "distance_km": 10.05,
+      "moving_time_sec": 4260,
+      "distance_m": 10050
+    },
+    "21393721610": {
+      "id": "21393721610",
+      "athlete": "Yudo Adrian",
+      "athleteId": "16988697",
+      "startDate": "2026-12-18T23:44:07Z",
+      "type": "Run",
+      "distance_km": 17.01,
+      "moving_time_sec": 5040,
+      "distance_m": 17010
+    },
     "21393516777": {
       "id": "21393516777",
       "athlete": "Gems -",
@@ -30,16 +70,6 @@
       "moving_time_sec": 2800,
       "distance_m": 6030
     },
-    "21393318793": {
-      "id": "21393318793",
-      "athlete": "Lyutasya .",
-      "athleteId": "128643628",
-      "startDate": "2026-12-18T22:38:23Z",
-      "type": "Run",
-      "distance_km": 11.23,
-      "moving_time_sec": 5100,
-      "distance_m": 11230
-    },
     "21393247299": {
       "id": "21393247299",
       "athlete": "Brent F",
@@ -49,6 +79,16 @@
       "distance_km": 15.16,
       "moving_time_sec": 5160,
       "distance_m": 15160
+    },
+    "21393911015": {
+      "id": "21393911015",
+      "athlete": "Ardy Fardiansyah",
+      "athleteId": "32392407",
+      "startDate": "2026-12-18T22:27:00Z",
+      "type": "Run",
+      "distance_km": 11.54,
+      "moving_time_sec": 4140,
+      "distance_m": 11540
     },
     "21393456436": {
       "id": "21393456436",
@@ -60,16 +100,6 @@
       "moving_time_sec": 4980,
       "distance_m": 9990
     },
-    "21393169569": {
-      "id": "21393169569",
-      "athlete": "Alex Rusman",
-      "athleteId": "153243434",
-      "startDate": "2026-12-18T22:26:29Z",
-      "type": "Run",
-      "distance_km": 10.24,
-      "moving_time_sec": 4560,
-      "distance_m": 10240
-    },
     "21393076652": {
       "id": "21393076652",
       "athlete": "Muzammil Akhmad",
@@ -79,6 +109,16 @@
       "distance_km": 10,
       "moving_time_sec": 4080,
       "distance_m": 10000
+    },
+    "21393720381": {
+      "id": "21393720381",
+      "athlete": "Yudo Adrian",
+      "athleteId": "16988697",
+      "startDate": "2026-12-18T23:36:53Z",
+      "type": "Run",
+      "distance_km": 1.09,
+      "moving_time_sec": 365,
+      "distance_m": 1090
     },
     "21393023687": {
       "id": "21393023687",
@@ -99,106 +139,6 @@
       "distance_km": 8.59,
       "moving_time_sec": 3840,
       "distance_m": 8590
-    },
-    "21392866398": {
-      "id": "21392866398",
-      "athlete": "Boris Lethe",
-      "athleteId": "37690983",
-      "startDate": "2026-12-18T22:36:08Z",
-      "type": "Run",
-      "distance_km": 5.52,
-      "moving_time_sec": 2813,
-      "distance_m": 5520
-    },
-    "21392714013": {
-      "id": "21392714013",
-      "athlete": "Jun Pang",
-      "athleteId": "19762198",
-      "startDate": "2026-12-18T20:59:34Z",
-      "type": "Run",
-      "distance_km": 13.29,
-      "moving_time_sec": 5400,
-      "distance_m": 13290
-    },
-    "21393523246": {
-      "id": "21393523246",
-      "athlete": "Renaldi Wijaya",
-      "athleteId": "143447083",
-      "startDate": "2026-12-18T13:15:52Z",
-      "type": "Run",
-      "distance_km": 7,
-      "moving_time_sec": 2519,
-      "distance_m": 7000
-    },
-    "21387998092": {
-      "id": "21387998092",
-      "athlete": "Farhan Kastaa",
-      "athleteId": "1390057573",
-      "startDate": "2026-12-18T12:12:12Z",
-      "type": "Run",
-      "distance_km": 4.1,
-      "moving_time_sec": 2228,
-      "distance_m": 4100
-    },
-    "21387980095": {
-      "id": "21387980095",
-      "athlete": "Andreas Mario",
-      "athleteId": "64642890",
-      "startDate": "2026-12-18T11:49:45Z",
-      "type": "Run",
-      "distance_km": 10.04,
-      "moving_time_sec": 4560,
-      "distance_m": 10040
-    },
-    "21387514693": {
-      "id": "21387514693",
-      "athlete": "Rudy Hartono",
-      "athleteId": "27222012",
-      "startDate": "2026-12-18T11:53:03Z",
-      "type": "Run",
-      "distance_km": 5.55,
-      "moving_time_sec": 2371,
-      "distance_m": 5550
-    },
-    "21387487093": {
-      "id": "21387487093",
-      "athlete": "Retno P",
-      "athleteId": "190280699",
-      "startDate": "2026-12-18T11:45:54Z",
-      "type": "Run",
-      "distance_km": 5.13,
-      "moving_time_sec": 2456,
-      "distance_m": 5130
-    },
-    "21387139686": {
-      "id": "21387139686",
-      "athlete": "william fernando",
-      "athleteId": "30574816",
-      "startDate": "2026-12-18T11:14:30Z",
-      "type": "Run",
-      "distance_km": 5.5,
-      "moving_time_sec": 2526,
-      "distance_m": 5500
-    },
-    "21387059709": {
-      "id": "21387059709",
-      "athlete": "Oline CJ",
-      "athleteId": "105349381",
-      "startDate": "2026-12-18T10:51:42Z",
-      "type": "Run",
-      "distance_km": 8.35,
-      "moving_time_sec": 3465,
-      "distance_m": 8350
-    },
-    "21386747384": {
-      "id": "21386747384",
-      "athlete": "severinus tyan",
-      "athleteId": "27221918",
-      "startDate": "2026-12-18T09:34:54Z",
-      "type": "Run",
-      "distance_km": 10.1,
-      "moving_time_sec": 4920,
-      "distance_m": 10100
     }
   }
 }
