@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T13:51:27.023Z",
+  "generated_at": "2026-12-19T18:06:21.097Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -13,9 +13,9 @@
     "url": "tangerangcrazyrunners"
   },
   "week_start": "2026-12-14",
-  "week_end": "2026-12-19",
+  "week_end": "2026-12-20",
   "metric": "distance",
-  "total_activities": 14,
+  "total_activities": 13,
   "total_athletes": 10,
   "leaderboard": [
     {
@@ -31,17 +31,6 @@
     },
     {
       "rank": 2,
-      "name": "Yudo Adrian",
-      "distance_km": 18.1,
-      "moving_time_sec": 5405,
-      "moving_time": "1j 30m",
-      "pace": "4:59",
-      "activities": 2,
-      "elev_m": 0,
-      "photo": "assets/athletes/16988697.jpg"
-    },
-    {
-      "rank": 3,
       "name": "Toni Djiaw",
       "distance_km": 17.19,
       "moving_time_sec": 6000,
@@ -52,18 +41,18 @@
       "photo": "assets/athletes/142218523.jpg"
     },
     {
-      "rank": 4,
-      "name": "Erwin Hauw",
-      "distance_km": 16.3,
-      "moving_time_sec": 6660,
-      "moving_time": "1j 51m",
-      "pace": "6:49",
+      "rank": 3,
+      "name": "Yudo Adrian",
+      "distance_km": 17.01,
+      "moving_time_sec": 5040,
+      "moving_time": "1j 24m",
+      "pace": "4:56",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/66730311.jpg"
+      "photo": "assets/athletes/16988697.jpg"
     },
     {
-      "rank": 5,
+      "rank": 4,
       "name": "Brent F",
       "distance_km": 15.16,
       "moving_time_sec": 5160,
@@ -74,7 +63,7 @@
       "photo": "assets/athletes/1047634846.jpg"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "name": "Rudy Yulianus",
       "distance_km": 12.01,
       "moving_time_sec": 5460,
@@ -84,7 +73,7 @@
       "elev_m": 0
     },
     {
-      "rank": 7,
+      "rank": 6,
       "name": "Ardy Fardiansyah",
       "distance_km": 11.54,
       "moving_time_sec": 4140,
@@ -95,7 +84,7 @@
       "photo": "assets/athletes/32392407.jpg"
     },
     {
-      "rank": 8,
+      "rank": 7,
       "name": "Michael Eric TCR",
       "distance_km": 10.05,
       "moving_time_sec": 4260,
@@ -106,7 +95,7 @@
       "photo": "assets/athletes/30999811.jpg"
     },
     {
-      "rank": 9,
+      "rank": 8,
       "name": "Fritz Wildan",
       "distance_km": 10,
       "moving_time_sec": 4320,
@@ -117,7 +106,7 @@
       "photo": "assets/athletes/26923775.jpg"
     },
     {
-      "rank": 10,
+      "rank": 9,
       "name": "Muzammil Akhmad",
       "distance_km": 10,
       "moving_time_sec": 4080,
@@ -126,6 +115,17 @@
       "activities": 1,
       "elev_m": 0,
       "photo": "assets/athletes/18602303.jpg"
+    },
+    {
+      "rank": 10,
+      "name": "Sherly Tusita",
+      "distance_km": 9.99,
+      "moving_time_sec": 4980,
+      "moving_time": "1j 23m",
+      "pace": "8:18",
+      "activities": 1,
+      "elev_m": 0,
+      "photo": "assets/athletes/30504885.jpg"
     }
   ]
 }
