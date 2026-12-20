@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T09:55:04.594Z",
+  "generated_at": "2026-12-20T15:32:38.113Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -118,14 +118,14 @@
     },
     {
       "rank": 10,
-      "name": "B A R A T LSP",
-      "distance_km": 5,
-      "moving_time_sec": 2230,
-      "moving_time": "37m 10s",
-      "pace": "7:26",
+      "name": "Farhan Kastaa",
+      "distance_km": 4.51,
+      "moving_time_sec": 1217,
+      "moving_time": "20m 17s",
+      "pace": "4:30",
       "activities": 1,
       "elev_m": 0,
-      "photo": "assets/athletes/71432630.jpg"
+      "photo": "assets/athletes/1390057573.jpg"
     }
   ]
 }
