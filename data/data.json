@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T03:42:16.788Z",
+  "generated_at": "2026-12-20T09:55:04.594Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -15,7 +15,7 @@
   "week_start": "2026-12-14",
   "week_end": "2026-12-20",
   "metric": "distance",
-  "total_activities": 16,
+  "total_activities": 15,
   "total_athletes": 10,
   "leaderboard": [
     {
@@ -53,6 +53,16 @@
     },
     {
       "rank": 4,
+      "name": "Ike Kusumawati",
+      "distance_km": 16.08,
+      "moving_time_sec": 7620,
+      "moving_time": "2j 7m",
+      "pace": "7:54",
+      "activities": 1,
+      "elev_m": 0
+    },
+    {
+      "rank": 5,
       "name": "Aldino Wijaksono",
       "distance_km": 11.17,
       "moving_time_sec": 3840,
@@ -63,17 +73,18 @@
       "photo": "assets/athletes/128769022.jpg"
     },
     {
-      "rank": 5,
-      "name": "Aditra AL",
-      "distance_km": 10.33,
-      "moving_time_sec": 4440,
-      "moving_time": "1j 14m",
-      "pace": "7:10",
+      "rank": 6,
+      "name": "Denny Hy",
+      "distance_km": 8.4,
+      "moving_time_sec": 3075,
+      "moving_time": "51m 15s",
+      "pace": "6:06",
       "activities": 1,
-      "elev_m": 0
+      "elev_m": 0,
+      "photo": "assets/athletes/62565051.jpg"
     },
     {
-      "rank": 6,
+      "rank": 7,
       "name": "Harmada Hutajulu",
       "distance_km": 7.59,
       "moving_time_sec": 3660,
@@ -82,16 +93,6 @@
       "activities": 1,
       "elev_m": 0,
       "photo": "assets/athletes/20040717.jpg"
-    },
-    {
-      "rank": 7,
-      "name": "silas soetrisno",
-      "distance_km": 5.2,
-      "moving_time_sec": 2413,
-      "moving_time": "40m 13s",
-      "pace": "7:44",
-      "activities": 1,
-      "elev_m": 0
     },
     {
       "rank": 8,
