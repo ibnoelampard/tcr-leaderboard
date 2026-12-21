@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T11:40:46.130Z",
+  "generated_at": "2026-12-21T20:48:26.147Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -13,119 +13,9 @@
     "url": "tangerangcrazyrunners"
   },
   "week_start": "2026-12-21",
-  "week_end": "2026-12-21",
+  "week_end": "2026-12-22",
   "metric": "distance",
-  "total_activities": 10,
-  "total_athletes": 10,
-  "leaderboard": [
-    {
-      "rank": 1,
-      "name": "Aditya Rudy",
-      "distance_km": 11.02,
-      "moving_time_sec": 4500,
-      "moving_time": "1j 15m",
-      "pace": "6:48",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/27344421.jpg"
-    },
-    {
-      "rank": 2,
-      "name": "severinus tyan",
-      "distance_km": 10.44,
-      "moving_time_sec": 3550,
-      "moving_time": "59m 10s",
-      "pace": "5:40",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/27221918.jpg"
-    },
-    {
-      "rank": 3,
-      "name": "Santi Kurniasari",
-      "distance_km": 10.01,
-      "moving_time_sec": 4680,
-      "moving_time": "1j 18m",
-      "pace": "7:48",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/50128426.jpg"
-    },
-    {
-      "rank": 4,
-      "name": "Muzammil Akhmad",
-      "distance_km": 10,
-      "moving_time_sec": 3720,
-      "moving_time": "1j 2m",
-      "pace": "6:12",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/18602303.jpg"
-    },
-    {
-      "rank": 5,
-      "name": "Feeding Frenzy",
-      "distance_km": 8.7,
-      "moving_time_sec": 3598,
-      "moving_time": "59m 58s",
-      "pace": "6:54",
-      "activities": 1,
-      "elev_m": 0
-    },
-    {
-      "rank": 6,
-      "name": "Riki Lie",
-      "distance_km": 6.01,
-      "moving_time_sec": 2430,
-      "moving_time": "40m 30s",
-      "pace": "6:44",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/122081422.jpg"
-    },
-    {
-      "rank": 7,
-      "name": "Boris Lethe",
-      "distance_km": 5.71,
-      "moving_time_sec": 2164,
-      "moving_time": "36m 4s",
-      "pace": "6:19",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/37690983.jpg"
-    },
-    {
-      "rank": 8,
-      "name": "Gloria Guida",
-      "distance_km": 5.27,
-      "moving_time_sec": 3279,
-      "moving_time": "54m 39s",
-      "pace": "10:22",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/30268008.jpg"
-    },
-    {
-      "rank": 9,
-      "name": "Fritz Wildan",
-      "distance_km": 5.23,
-      "moving_time_sec": 2226,
-      "moving_time": "37m 6s",
-      "pace": "7:06",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/26923775.jpg"
-    },
-    {
-      "rank": 10,
-      "name": "Ibnoelampard Noe",
-      "distance_km": 1.39,
-      "moving_time_sec": 1247,
-      "moving_time": "20m 47s",
-      "pace": "14:57",
-      "activities": 1,
-      "elev_m": 0,
-      "photo": "assets/athletes/130551674.jpg"
-    }
-  ]
+  "total_activities": 0,
+  "total_athletes": 0,
+  "leaderboard": []
 }
