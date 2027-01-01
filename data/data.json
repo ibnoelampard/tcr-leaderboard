@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T09:18:47.446Z",
+  "generated_at": "2027-01-01T17:55:59.794Z",
   "filter_mode": "weekly",
   "club": {
     "id": 223457,
@@ -13,7 +13,7 @@
     "url": "tangerangcrazyrunners"
   },
   "week_start": "2026-12-28",
-  "week_end": "2027-01-01",
+  "week_end": "2027-01-02",
   "metric": "distance",
   "total_activities": 0,
   "total_athletes": 0,
